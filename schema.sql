@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS student_mini;
+USE student_mini;
+
+CREATE TABLE IF NOT EXISTS students (
+  id INT PRIMARY KEY AUTO_INCREMENT,
+  name VARCHAR(100) NOT NULL,
+  dept VARCHAR(50),
+  year INT
+);
+
+SHOW TABLES;
