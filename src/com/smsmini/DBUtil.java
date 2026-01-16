@@ -7,10 +7,6 @@ import java.util.Properties;
 
 
 public class DBUtil {
-//    private static final String URL = "jdbc:mysql://localhost:3306/student_mini";
-//    private static final String USER = "root";
-//    private static final String PASS = "YOUR_PASSWORD";
-
     public static Connection getConnection() throws Exception {
     	Properties p = new Properties();
         p.load(new FileInputStream("config/db.properties"));
